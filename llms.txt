@@ -1,0 +1,18 @@
+# Zeist Zoemt Duurzaam
+
+> Lokaal initiatief in Zeist (Nederland) voor de wilde bij. Praktische, Nederlandstalige tips voor burgers, bedrijven en de gemeente om tuinen, balkons, bedrijfsterreinen en groenstroken bijvriendelijk te maken: voedsel, nestplekken en onderhoud met rust.
+
+De website bestaat uit één pagina (index.html) met vier doelgroepsecties. De inhoud is ook beschikbaar als losse Markdown-bestanden; die zijn de beste bron om te lezen of te citeren. Zeist ontving in 2018 van Nederland Zoemt het predicaat 'Bijvriendelijke gemeente'.
+
+## Pagina's
+
+- [Overzicht](content/index.md): Introductie, kerncijfers (350+ soorten wilde bijen in Nederland, 70% nestelt onder de grond, 5% gebruikt een bijenhotel) en inhoudsopgave
+- [Voor burgers](content/voor-burgers.md): Drie uitgangspunten voor balkon en tuin: zorg voor voedsel, maak nestplekken, onderhoud met rust
+- [Niet winterklaar, wel bijenklaar](content/seizoenen.md): Tuintips per seizoen (voorjaar, zomer, najaar, winter): laat uitgebloeide planten en blad liggen, maai gefaseerd, snoei pas na 15 maart
+- [Voor bedrijven](content/voor-bedrijven.md): Bijvriendelijk beheer van het bedrijfsterrein (beplanting, minder maaien, nestruimte, geen insecticiden) en een zaadmengsel als cadeau voor personeel
+- [Voor de gemeente](content/voor-de-gemeente.md): Wat gemeente Zeist doet: bloemrijk groenbeheer, duurzame keuzes, samenwerking met inwoners en het predicaat Bijvriendelijke gemeente
+- [Doe mee](content/doe-mee.md): Oproep om klein te beginnen, link naar plantentips en zes handige adressen van kwekerijen en leveranciers
+
+## Optional
+
+- [Volledige inhoud](llms-full.txt): Alle bovenstaande Markdown-bestanden achter elkaar in één bestand
